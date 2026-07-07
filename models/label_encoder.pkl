@@ -1,0 +1,6 @@
+# LabelEncoder transforme le texte (Good/Standard/Poor) en chiffres (0/1/2)
+
+encodeur_y = LabelEncoder()
+y_encode = encodeur_y.fit_transform(y)
+
+print("Classes trouvées :", encodeur_y.classes_)
